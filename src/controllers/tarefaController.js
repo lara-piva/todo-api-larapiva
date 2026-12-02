@@ -20,7 +20,6 @@ async function criar(req, res) {
     res.status(400).json({ erro: erro });
     return;
   }
-
   const novaTarefa = await tarefaService.criarTarefa(req.body);
   res.status(201).json(novaTarefa);
 }
@@ -31,7 +30,6 @@ async function atualizar(req, res) {
     res.status(400).json({ erro: erro });
     return;
   }
-
   const tarefaAtualizada = await tarefaService.atualizarTarefa(
     req.params.id,
     req.body
@@ -49,7 +47,6 @@ async function atualizarParcial(req, res) {
     res.status(400).json({ erro: erro });
     return;
   }
-
   const tarefaAtualizada = await tarefaService.atualizarParcialTarefa(
     req.params.id,
     req.body
