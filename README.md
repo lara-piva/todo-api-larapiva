@@ -31,7 +31,7 @@ API de gestão de tarefas feita com Node.js, Express e MySQL, no padrão MVC.
 
 ## Diagrama de classes
 
-![Diagrama de classes]()
+![Diagrama de classes](docs/diagrama-classes.png)
 
 ---
 
