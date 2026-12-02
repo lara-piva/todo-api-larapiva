@@ -43,7 +43,7 @@ API de gestão de tarefas feita com Node.js, Express e MySQL, no padrão MVC.
 
 **Quadro no início:**
 
-![Quadro no início do Sprint 1](docs/sprint1-inicio.png)
+![Quadro no início do Sprint 1](docs/sprint-inicio.png)
 
 **Quadro no fim:**
 
